@@ -1463,3 +1463,63 @@ a {
 .sinopse p {
   margin-bottom: 0;
 }
+
+/* Capa com imagem: mantém a lombada e encaixa a imagem ao lado dela */
+.capa:has(img) {
+  padding: 0 0 0 0.85rem; /* mesma largura da lombada do gradiente */
+  overflow: hidden;
+}
+
+.capa img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* ===== Livros em destaque (index): capa em cima, texto embaixo ===== */
+.cartoes-livros {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.cartoes-livros .cartao-livro {
+  display: block;
+  min-width: 0;
+}
+
+/* a proporção de capa de livro controla a altura, sem esticar nada */
+.cartoes-livros .capa {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 2 / 3;
+  margin-bottom: 0.75rem;
+}
+
+/* capa com imagem: lombada continua visível e a imagem preenche o resto */
+.capa:has(img),
+.cartoes-livros .capa:has(img) {
+  padding: 0 0 0 0.85rem;
+  overflow: hidden;
+}
+
+.capa img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+@media (max-width: 1024px) {
+  .cartoes-livros {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .cartoes-livros {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.75rem;
+  }
+}
