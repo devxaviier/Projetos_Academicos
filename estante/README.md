@@ -5,11 +5,11 @@ Desenvolvimento de Interfaces (CEUB, 2/2026).
 
 ## Versões
 
-| Versão | Status          | Conteúdo                                                   |
-| ------ | --------------- | ---------------------------------------------------------- |
-| v1.0   | Concluída       | Estrutura em HTML, CSS básico, cartões, rodapé             |
-| v2.0   | Em planejamento | Carrossel, abas de pesquisa, formulário, modo claro/escuro |
-| v3.0   | Em planejamento | Login, aba de acessibilidade, WCAG e contraste             |
+| Versão | Status    | Conteúdo                                                   |
+| ------ | --------- | ---------------------------------------------------------- |
+| v1.0   | Concluída | Estrutura em HTML, CSS básico, cartões, rodapé             |
+| v2.0   | Concluída | Carrossel, abas de pesquisa, formulário, modo claro/escuro |
+| v3.0   | Concluída | Login, aba de acessibilidade, WCAG e contraste             |
 
 ## Versão 1 (v1.0)
 
@@ -30,6 +30,10 @@ Desenvolvimento de Interfaces (CEUB, 2/2026).
 - A v1 é só o esqueleto; as cores definitivas entram em versão posterior.
 
 ### Como executar
+
+Site publicado: https://devxaviier.github.io/Projetos_Academicos/estante/
+
+Localmente:
 
 Abra a pasta `estante` no VS Code e use a extensão Live Server no `index.html`.
 
@@ -78,7 +82,7 @@ Segunda versão do Estante. Na v1 existiam as páginas Início, Livro e Contato;
 - Campos de busca com `label` associado.
 - Contagem de resultados da busca anunciada com `role="status"`.
 - Tema e tamanho da fonte persistem entre as páginas.
-- Contraste entre texto e fundo: _(preencher com os valores que você medir no WebAIM Contrast Checker, nos dois temas)_
+- Contraste entre texto e fundo: 12,6:1 no modo claro e 13,9:1 no modo escuro, ambos acima do mínimo de 4,5:1 do nível AA. A tabela completa está na página Acessibilidade.
 
 ### Arquivos novos na v2
 

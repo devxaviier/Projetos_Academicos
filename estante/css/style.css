@@ -28,6 +28,7 @@
   --hover-bg: #bad6f3;
   --hover-texto: #384959;
   --erro: #b00020;
+  --erro-painel: #7a0016;
   --fonte-titulo: "Typewriter", "Courier New", Courier, monospace;
   --fonte-texto: "Source Sans 3", "Segoe UI", Arial, sans-serif;
   --raio: 10px;
@@ -43,6 +44,7 @@
   --hover-bg: #bdddfc;
   --hover-texto: #1e2933;
   --erro: #ff8a80;
+  --erro-painel: #ffd6d2;
   color-scheme: dark;
 }
 
@@ -447,6 +449,10 @@ button:hover {
   min-height: 1.25rem;
   color: var(--erro);
   font-size: 0.9rem;
+}
+
+.login-card .formulario .erro {
+  color: var(--erro-painel);
 }
 
 .formulario .sucesso {
