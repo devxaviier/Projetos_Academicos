@@ -5,9 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Título do livro · Estante</title>
     <link rel="stylesheet" href="css/style.css" />
-    <script src="js/tema.js"></script>
+       <script src="js/tema.js"></script>
     <script src="js/fonte.js"></script>
     <script src="js/usuario.js"></script>
+  </head>
   </head>
   <body>
     <!-- parte do cabeçalho com logo e menu de navegação. -->
@@ -32,13 +33,13 @@
     <main>
       <div class="livro-detalhe">
         <div class="capa capa-grande">
-          <img src="img/teste_capa.png" alt="Capa do livro Título do livro" />
+          <img id="livro-capa" alt="Capa do livro Título do livro" />
         </div>
 
         <section>
-          <h1>Título do livro</h1>
-          <p>Autor · Ano · Gênero</p>
-          <p>★★★★☆ nota média</p>
+          <h1 id="livro-titulo">Título do livro</h1>
+          <p id="livro-info">Autor · Ano · Gênero</p>
+          <p id="livro-nota">★★★★☆ nota média</p>
 
           <div class="botoes">
             <button type="button">Quero ler</button>
@@ -48,7 +49,7 @@
 
           <div class="sinopse">
             <h2>Sinopse</h2>
-            <p>
+            <p id="livro-sinopse">
               Texto da sinopse do livro. Por enquanto é um texto de exemplo.
             </p>
           </div>
@@ -78,5 +79,6 @@
         <a href="acessibilidade.html">Acessibilidade (WCAG)</a>
       </nav>
     </footer>
+    <script src="js/livro.js"></script>
   </body>
 </html>
